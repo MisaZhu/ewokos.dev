@@ -1,0 +1,17 @@
+*startfile:
+
+
+*endfile:
+
+
+*libgcc:
+-lgcc
+
+*lib:
+--start-group -lewoksys -lc -lgloss -lopenlibm --end-group
+
+*link:
++ -L/lib %{!shared:%{!r:-Ttext=100}}
+
+*cc1plus:
++ -fno-use-cxa-atexit -fno-exceptions -fno-rtti

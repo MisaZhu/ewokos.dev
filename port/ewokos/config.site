@@ -1,0 +1,7 @@
+# Cross-compile cache presets loaded by EVERY autoconf configure in this port
+# (top-level and sub-configures) via the CONFIG_SITE environment variable.
+# GCC's sub-configure runs AC_C_BIGENDIAN in C++ mode, where its magic-array
+# probe (0x89D3... into short int) is a narrowing error under the default
+# gnu++17, so the cross fallback always reports "unknown endianness".
+# aarch64 EwokOS is little-endian.
+ac_cv_c_bigendian=no

@@ -1,0 +1,15 @@
+# Per-arch autotools build trees (configured objects, stamps, staged GCC);
+# the scripts directly under build/ (configure-*.sh, relink-toolchain.sh,
+# test probes) ARE tracked.
+/build/*/
+# Legacy/manual build leftovers at the port root.
+/aarch64/
+/deps/
+# GNU make port objects.
+/make/aarch64/
+*.o
+*.d
+.hw-current
+.DS_*
+__pycache__/
+*.pyc
